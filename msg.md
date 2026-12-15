@@ -110,7 +110,7 @@
 
 
 
-**https://discord.gg/9ehTd9d9xy**
+**https://discord.gg/Gx8DE5zKz**
 
 
 
